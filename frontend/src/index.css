@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Font Body: Simpel dan mudah dibaca */
+  font-family: 'Lato', 'Helvetica Neue', sans-serif;
+  /* Background Cream Lembut */
+  background-color: #F9F7F2;
+  color: #4E342E; /* Warna teks Coklat Tua (Espresso) */
+  min-height: 100vh;
+  padding: 40px 20px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Header Klasik */
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #D7CCC8; /* Garis pemisah tipis */
+}
+
+.header h1 {
+  /* Font Judul: Serif/Klasik */
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #3E2723; /* Coklat sangat tua */
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.header p {
+  font-size: 1.1rem;
+  color: #795548; /* Coklat muda */
+  font-style: italic;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* Card Design: Minimalis & Elegan */
+.card {
+  background: #FFFFFF;
+  border: 1px solid #EFEBE9;
+  border-radius: 4px; /* Sudut sedikit kotak agar lebih klasik */
+  padding: 35px;
+  box-shadow: 0 4px 20px rgba(78, 52, 46, 0.05); /* Bayangan coklat halus */
+}
+
+.card h2 {
+  font-family: 'Playfair Display', serif;
+  color: #3E2723;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #F5F5DC; /* Garis bawah cream */
+  padding-bottom: 10px;
+  display: inline-block;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #5D4037;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 15px;
+  background-color: #FAFAFA;
+  border: 1px solid #D7CCC8;
+  border-radius: 2px;
+  font-size: 1rem;
+  color: #4E342E;
+  font-family: 'Lato', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #8D6E63;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(141, 110, 99, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Button: Coklat Mewah */
+.btn {
+  width: 100%;
+  padding: 16px;
+  background-color: #6D4C41; /* Coklat Kopi */
+  color: #F9F7F2; /* Teks Cream */
+  border: none;
+  border-radius: 2px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #5D4037; /* Coklat lebih tua saat hover */
+}
+
+.btn:disabled {
+  background-color: #D7CCC8;
+  cursor: not-allowed;
+}
+
+/* Result Section */
+.result {
+  background-color: #FBE9E7; /* Coklat kemerahan sangat muda */
+  padding: 25px;
+  border-radius: 2px;
+  border-left: 4px solid #8D6E63;
+  margin-top: 30px;
+}
+
+.result h3 {
+  font-family: 'Playfair Display', serif;
+  color: #3E2723;
+  margin-bottom: 15px;
+}
+
+/* Sentiment Badges: Warna Pastel/Muted */
+.sentiment-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 2px;
+}
+
+.sentiment-positive {
+  background-color: #E8F5E9; /* Hijau pucat */
+  color: #2E7D32; /* Hijau tua klasik */
+  border: 1px solid #C8E6C9;
+}
+
+.sentiment-negative {
+  background-color: #FFEBEE; /* Merah pucat */
+  color: #C62828; /* Merah marun */
+  border: 1px solid #FFCDD2;
+}
+
+.sentiment-neutral {
+  background-color: #EFEBE9; /* Abu kecoklatan */
+  color: #5D4037; /* Coklat */
+  border: 1px solid #D7CCC8;
+}
+
+/* Key Points */
+.key-points {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+.key-points h4 {
+  font-family: 'Playfair Display', serif;
+  color: #5D4037;
+  margin-bottom: 10px;
+}
+
+.key-points-content {
+  font-size: 0.95rem;
+  color: #4E342E;
+  white-space: pre-wrap;
+}
+
+/* Error Message */
+.error {
+  background-color: #FFEBEE;
+  color: #C62828;
+  padding: 15px;
+  border: 1px solid #FFCDD2;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+/* Reviews List */
+.reviews-list {
+  grid-column: 1 / -1; /* Full width */
+  margin-top: 40px;
+}
+
+.reviews-list h2 {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+  color: #3E2723;
+}
+
+.review-item {
+  background: #FFFFFF;
+  border: 1px solid #EFEBE9;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 2px;
+  transition: transform 0.2s;
+}
+
+.review-item:hover {
+  border-color: #D7CCC8;
+  transform: translateY(-2px);
+}
+
+.review-item h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #3E2723;
+  margin-bottom: 10px;
+}
+
+.review-text {
+  color: #5D4037;
+  font-style: italic;
+  margin-bottom: 15px;
+  padding-left: 15px;
+  border-left: 3px solid #D7CCC8;
+}
+
+.review-date {
+  margin-top: 15px;
+  font-size: 0.8rem;
+  color: #9E9E9E;
+  text-align: right;
+  font-style: italic;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+  
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .card {
+    padding: 25px;
+  }
+}
